@@ -253,6 +253,17 @@
   scroll-margin-top: 92px;
 }
 
+.blog-day-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  max-height: 340px;
+  margin: 0 0 20px;
+  object-fit: cover;
+  border-radius: 12px;
+  background: var(--bg-muted, #EBE8E1);
+}
+
 .blog-day h3 {
   margin: 0 0 20px;
   font-size: clamp(1.2rem, 3vw, 1.55rem);
