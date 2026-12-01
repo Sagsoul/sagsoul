@@ -389,6 +389,23 @@ footer [style*="color: var(--n600)"] { color: var(--n400) !important; }
 /* ============================================================
    ACCESSIBILITY
    ============================================================ */
+html { scroll-padding-top: 5rem; }
+
+/* Mobile drawer: cap its height so short/landscape screens keep page content visible,
+   and keep anchor targets below header + drawer while it is open */
+@media (max-width: 767px) {
+  header div.peer-checked\:flex {
+    max-height: min(22.5rem, 50vh);
+    max-height: min(22.5rem, 50dvh);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  html:has(#mobile-menu-toggle:checked) {
+    scroll-padding-top: calc(4rem + min(22.5rem, 50vh) + 1rem);
+    scroll-padding-top: calc(4rem + min(22.5rem, 50dvh) + 1rem);
+  }
+}
+
 a:focus-visible,
 button:focus-visible,
 input:focus-visible,
